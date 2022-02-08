@@ -145,13 +145,6 @@ implementing the top-level dot points.
 - SWP, SWPA, SWPAL, SWPL
 - SWPB, SWPAB, SWPALB, SWPLB
 - SWPH, SWPAH, SWPALH, SWPLH
-- UBFM
-  - LSL (imm)
-  - LSR (imm)
-  - UBFIZ
-  - UBFX
-  - UXTB
-  - UXTH
 
 
 ## Logical/bitfield operations
@@ -200,6 +193,13 @@ implementing the top-level dot points.
   - SXTB
   - SXTH
   - SXTW
+- UBFM
+  - LSL (imm)
+  - LSR (imm)
+  - UBFIZ
+  - UBFX
+  - UXTB
+  - UXTH
 
 
 ## Integer arithmetic and related
