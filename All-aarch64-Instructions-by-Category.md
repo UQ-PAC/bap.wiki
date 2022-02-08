@@ -11,6 +11,10 @@ Abbreviations:
 - ext: extended register
 - vec: vector
 
+Indented dot-points indicate **aliases** of the parent instruction.
+LLVM automatically de-aliases these, so we only need to worry about
+implementing the top-level dot points.
+
 ## Moves, stores, loads
 - LDADD, LDADDA, LDADDAL, LDADDL
   - STADD, STADDL
