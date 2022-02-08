@@ -268,7 +268,159 @@ implementing the top-level dot points.
 - TBZ
 
 
-## :x: FP/Vector/SIMD instructions
+## Other atomic operations
+- CAS, CASA, CASAL, CASL
+- CASB, CASAB, CASALB, CASLB
+- CASH, CASAH, CASALH, CASLH
+- CASP, CASPA, CASPAL, CASPL
+- CCMN (imm)
+- CCMN (reg)
+- CCMP (imm)
+- CCMP (reg)
+- ✅ CSEL
+- ✅ CSINC
+  - CINC
+  - CSET
+- ✅ CSINV
+  - CINV
+  - CSETM
+- ✅ CSNEG
+  - CNEG
+
+
+## ❓ Cryptographic instructions
+Let's finish the others before getting to these..
+- AESD
+- AESE
+- AESIMC
+- AESMC
+- CRC32B, CRC32H, CRC32W, CRC32X
+- CRC32CB, CRC32CH, CRC32CW, CRC32CX
+- SHA1C
+- SHA1H
+- SHA1M
+- SHA1P
+- SHA1SU0
+- SHA1SU1
+- SHA256H
+- SHA256H2
+- SHA256SU0
+- SHA256SU1
+- SHA512H
+- SHA512H2
+- SHA512SU0
+- SHA512SU1
+- SHADD
+- SM3PARTW1
+- SM3PARTW2
+- SMESS1
+- SM3TT1A
+- SM3TT1B
+- SM3TT2A
+- SM3TT2B
+- SM4E
+- SM4EKEY
+
+
+## ❓ System/security/processor state instructions
+Some of these require us to model processor exceptions, privileges etc.
+Not sure if we're doing that.
+- AUTDA, AUTDZA
+- AUTDB, AUTDZB
+- AUTIA, AUTIA1716, AUTIASP, AUTIAZ, AUTIZA
+- AUTIB, AUTIB1716, AUTIBSP, AUTIBZ, AUTIZB
+- BLRAA, BLRAAZ, BLRAB, BLRABZ
+- BRAA, BRAAZ, BRAB, BRABZ
+- BTI
+- CFINV
+- CLREX
+- ERET
+- ERETAA, ERETAB
+- GMI
+- HLT
+- HVC
+- IRG
+- LDG
+- LDGV
+- LDRAA, LDRAB
+- LDTR
+- LDTRB
+- LDTRH
+- LDTRSB
+- LDTRSH
+- LDTRSW
+- PACDA, PACZDA
+- PACDB, PACDZB
+- PACGA
+- PACIA, PACIA1716, PACIASP, PACIAZ, PACIZA
+- PACIB, PACIB1716, PACIBSP, PACIBZ, PACIZB
+- PFRM (imm) [this is cool]
+- PFRM (literal)
+- PFRM (reg)
+- PFRM (unscaled offset)
+- RETAA, RETAB
+- RMIF
+- SETF8, SETF16
+- SMC
+- STTR
+- STTRB
+- STTRH
+- STXP
+- STXR
+- STXRB
+- STXRH
+- STZ2G
+- STZG
+- SVC
+- SYS
+  - AT
+  - CFP
+  - CPP
+  - DC
+  - DVP
+  - IC
+  - TLBI
+- SYSL
+- XAFlag
+- XPACD, XPACI, XPACLRI
+
+
+## Special instructions
+- CSDB
+- ✅ DMB
+- ✅ DSB
+- ESB
+- ✅ HINT
+- ✅ ISB
+- NOP
+- PSB CSYNC
+- PSSBB
+- SB
+- SEV
+- SEVL
+- SSBB
+- ST2G
+- STG
+- STGP
+- STGV
+- SUBG
+- TSB CSYNC
+- ✅ UDF
+- WFE
+- WFI
+- YIELD
+
+
+## ❓ Debug instructions
+Not sure how to implement these in Primus Lisp.
+- BRK
+- DCPS1
+- DCPS2
+- DCPS3
+- DRPS
+
+
+## ❌ FP/Vector/SIMD instructions
 I think implementing these is outside the scope of the project,
 but let me know if I'm wrong.
 - ABS
@@ -476,158 +628,6 @@ but let me know if I'm wrong.
 - XTN, XTN2
 - ZIP1
 - ZIP2
-
-
-## Other atomic operations
-- CAS, CASA, CASAL, CASL
-- CASB, CASAB, CASALB, CASLB
-- CASH, CASAH, CASALH, CASLH
-- CASP, CASPA, CASPAL, CASPL
-- CCMN (imm)
-- CCMN (reg)
-- CCMP (imm)
-- CCMP (reg)
-- ✅ CSEL
-- ✅ CSINC
-  - CINC
-  - CSET
-- ✅ CSINV
-  - CINV
-  - CSETM
-- ✅ CSNEG
-  - CNEG
-
-
-## ❓ Cryptographic instructions
-Let's finish the others before getting to these..
-- AESD
-- AESE
-- AESIMC
-- AESMC
-- CRC32B, CRC32H, CRC32W, CRC32X
-- CRC32CB, CRC32CH, CRC32CW, CRC32CX
-- SHA1C
-- SHA1H
-- SHA1M
-- SHA1P
-- SHA1SU0
-- SHA1SU1
-- SHA256H
-- SHA256H2
-- SHA256SU0
-- SHA256SU1
-- SHA512H
-- SHA512H2
-- SHA512SU0
-- SHA512SU1
-- SHADD
-- SM3PARTW1
-- SM3PARTW2
-- SMESS1
-- SM3TT1A
-- SM3TT1B
-- SM3TT2A
-- SM3TT2B
-- SM4E
-- SM4EKEY
-
-
-## ❓ System/security/processor state instructions
-Some of these require us to model processor exceptions, privileges etc.
-Not sure if we're doing that.
-- AUTDA, AUTDZA
-- AUTDB, AUTDZB
-- AUTIA, AUTIA1716, AUTIASP, AUTIAZ, AUTIZA
-- AUTIB, AUTIB1716, AUTIBSP, AUTIBZ, AUTIZB
-- BLRAA, BLRAAZ, BLRAB, BLRABZ
-- BRAA, BRAAZ, BRAB, BRABZ
-- BTI
-- CFINV
-- CLREX
-- ERET
-- ERETAA, ERETAB
-- GMI
-- HLT
-- HVC
-- IRG
-- LDG
-- LDGV
-- LDRAA, LDRAB
-- LDTR
-- LDTRB
-- LDTRH
-- LDTRSB
-- LDTRSH
-- LDTRSW
-- PACDA, PACZDA
-- PACDB, PACDZB
-- PACGA
-- PACIA, PACIA1716, PACIASP, PACIAZ, PACIZA
-- PACIB, PACIB1716, PACIBSP, PACIBZ, PACIZB
-- PFRM (imm) [this is cool]
-- PFRM (literal)
-- PFRM (reg)
-- PFRM (unscaled offset)
-- RETAA, RETAB
-- RMIF
-- SETF8, SETF16
-- SMC
-- STTR
-- STTRB
-- STTRH
-- STXP
-- STXR
-- STXRB
-- STXRH
-- STZ2G
-- STZG
-- SVC
-- SYS
-  - AT
-  - CFP
-  - CPP
-  - DC
-  - DVP
-  - IC
-  - TLBI
-- SYSL
-- XAFlag
-- XPACD, XPACI, XPACLRI
-
-
-## Special instructions
-- CSDB
-- ✅ DMB
-- ✅ DSB
-- ESB
-- ✅ HINT
-- ✅ ISB
-- NOP
-- PSB CSYNC
-- PSSBB
-- SB
-- SEV
-- SEVL
-- SSBB
-- ST2G
-- STG
-- STGP
-- STGV
-- SUBG
-- TSB CSYNC
-- ✅ UDF
-- WFE
-- WFI
-- YIELD
-
-
-## ❓ Debug instructions
-Not sure how to implement these in Primus Lisp.
-- BRK
-- DCPS1
-- DCPS2
-- DCPS3
-- DRPS
 
 
 ## Notes
