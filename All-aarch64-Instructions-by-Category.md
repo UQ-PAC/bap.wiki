@@ -141,9 +141,9 @@ implementing the top-level dot points.
 - STRB (reg)
 - STRH (imm)
 - STRH (reg)
-- STUR
-- STURB
-- STURH
+- STUR :white_check_mark: 
+- STURB :white_check_mark: 
+- STURH :white_check_mark: 
 - SWP, SWPA, SWPAL, SWPL
 - SWPB, SWPAB, SWPALB, SWPLB
 - SWPH, SWPAH, SWPALH, SWPLH
