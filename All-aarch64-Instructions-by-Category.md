@@ -1,8 +1,10 @@
 # All aarch64 instructions by category
 
-Use ✅ (`:white_check_mark:`) to mark implemented instructions,
-❌ (`:x:`) to mark ones we can't implement, and
-❓ (`:question:`) to raise issues.
+Legend:
+- ✅ (`:white_check_mark:`): mark implemented instructions
+- 🔜 (`:soon:`) for partially implemented instructions
+- ❌ (`:x:`) to mark ones we can't implement
+- ❓ (`:question:`) to raise issues
 
 Abbreviations:
 - imm: immediate
@@ -54,13 +56,13 @@ implementing the top-level dot points.
 - LDLARB
 - LDLARH
 - LDNP
-- LDP
+- 🔜 LDP
 - LDPSW
-- LDR (imm)
+- 🔜 LDR (imm)
 - LDR (literal)
-- LDR (reg)
-- LDRB (imm)
-- LDRB (reg)
+- 🔜 LDR (reg)
+- 🔜 LDRB (imm)
+- 🔜 LDRB (reg)
 - LDRH (imm)
 - LDRH (reg)
 - LDRSB (imm)
@@ -110,10 +112,10 @@ implementing the top-level dot points.
 - LDXR
 - LDXRB
 - LDXRH
-- MOVK
-- MOVN
+- ✅ MOVK
+- 🔜 MOVN
   - MOV (inverted wide imm)
-- MOVZ
+- ✅ MOVZ
   - MOV (wide imm)
 - MRS
 - MSR (imm)
@@ -132,10 +134,10 @@ implementing the top-level dot points.
 - STLXRB
 - STLXRH
 - STNP
-- STP
-- STR (imm)
-- STR (reg)
-- STRB (imm)
+- 🔜 STP
+- 🔜 STR (imm)
+- 🔜 STR (reg)
+- 🔜 STRB (imm)
 - STRB (reg)
 - STRH (imm)
 - STRH (reg)
@@ -148,8 +150,8 @@ implementing the top-level dot points.
 
 
 ## Logical/bitfield operations
-- AND (imm)
-- AND (shift)
+- ✅ AND (imm)
+- ✅ AND (shift)
 - ANDS (imm)
   - TST (imm)
 - ANDS (shift)
@@ -165,19 +167,19 @@ implementing the top-level dot points.
 - CLS
 - CLZ
 - EON (shift)
-- EOR (imm)
-- EOR (shift)
+- ✅ EOR (imm)
+- ✅ EOR (shift)
 - EXTR
   - ROR (imm)
 - LSLV
   - LSL (reg)
 - LSRV
   - LSR (reg)
-- ORN (shift)
+- ✅ ORN (shift)
   - MVN
-- ORR (imm)
+- ✅ ORR (imm)
   - MOV (bitmask imm)
-- ORR (shift)
+- ✅ ORR (shift)
   - MOV (reg)
 - RBIT
 - REV
@@ -186,14 +188,14 @@ implementing the top-level dot points.
 - REV32
 - RORV
   - ROR (reg)
-- SBFM
+- ✅ SBFM
   - ASR (imm)
   - SBFIZ
   - SBFX
   - SXTB
   - SXTH
   - SXTW
-- UBFM
+- ✅ UBFM
   - LSL (imm)
   - LSR (imm)
   - UBFIZ
@@ -206,9 +208,9 @@ implementing the top-level dot points.
 - ADC
 - ADCS
 - ADD (ext)
-- ADD (imm)
+- ✅ ADD (imm)
     - MOV (to/fro SP)
-- ADD (shift)
+- ✅ ADD (shift)
 - ADDG
 - ADDS (ext)
   - CMN (ext)
@@ -217,35 +219,35 @@ implementing the top-level dot points.
 - ADDS (shift)
   - CMN (shift)
 - ADR
-- ADRP
-- MADD
+- ✅ ADRP
+- ✅ MADD
   - MUL
-- MSUB
+- ✅ MSUB
   - MNEG
 - SBC
   - NGC
 - SBCS
   - NGCS
-- SDIV
+- ✅ SDIV
 - SMADDL
   - SMULL
 - SMSUBL
   - SMNEGL
-- SUB (ext)
-- SUB (imm)
-- SUB (shift)
+- 🔜 SUB (ext)
+- ✅ SUB (imm)
+- ✅ SUB (shift)
   - NEG (shift)
 - SUBP
 - SUBPS
   - CMPP
 - SUBS (ext)
   - CMP (ext)
-- SUBS (imm)
+- ✅ SUBS (imm)
   - CMP (imm)
-- SUBS (shift)
+- ✅ SUBS (shift)
   - CMP (shift)
   - NEGS
-- UDIV
+- ✅ UDIV
 - UMADDL
   - UMULL
 - UMSUBL
@@ -254,14 +256,14 @@ implementing the top-level dot points.
 
 
 ## Branch instructions
-- B.cond
-- B
-- BL
-- BLR
-- BR
-- CBNZ
-- CBZ
-- RET
+- ✅ B.cond
+- ✅ B
+- ✅ BL
+- ✅ BLR
+- ✅ BR
+- ✅ CBNZ
+- ✅ CBZ
+- ✅ RET
 - TBNZ
 - TBZ
 
@@ -485,14 +487,14 @@ but let me know if I'm wrong.
 - CCMN (reg)
 - CCMP (imm)
 - CCMP (reg)
-- CSEL
-- CSINC
+- ✅ CSEL
+- ✅ CSINC
   - CINC
   - CSET
-- CSINV
+- ✅ CSINV
   - CINV
   - CSETM
-- CSNEG
+- ✅ CSNEG
   - CNEG
 
 
@@ -595,11 +597,11 @@ Not sure if we're doing that.
 
 ## Special instructions
 - CSDB
-- DMB
-- DSB
+- ✅ DMB
+- ✅ DSB
 - ESB
-- HINT
-- ISB
+- ✅ HINT
+- ✅ ISB
 - NOP
 - PSB CSYNC
 - PSSBB
@@ -613,7 +615,7 @@ Not sure if we're doing that.
 - STGV
 - SUBG
 - TSB CSYNC
-- UDF
+- ✅ UDF
 - WFE
 - WFI
 - YIELD
