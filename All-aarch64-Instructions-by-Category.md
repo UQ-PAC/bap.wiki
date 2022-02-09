@@ -193,7 +193,7 @@ implementing the top-level dot points.
 | UMULH | ➖ |
 
 
-## Branch instructions
+## ✅ Branch instructions
 | Instructions | Status |
 | ------------ | :-------:|
 | B.cond | ✅ |
