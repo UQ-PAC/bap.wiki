@@ -204,8 +204,8 @@ implementing the top-level dot points.
 | CBNZ | ✅ |
 | CBZ | ✅ |
 | RET | ✅ |
-| TBNZ | ➖ |
-| TBZ | ➖ |
+| TBNZ | ✅ |
+| TBZ | ✅ |
 
 
 ## Other atomic operations
