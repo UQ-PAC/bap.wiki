@@ -215,10 +215,6 @@ implementing the top-level dot points.
 | CASB, CASAB, CASALB, CASLB | ➖ |
 | CASH, CASAH, CASALH, CASLH | ➖ |
 | CASP, CASPA, CASPAL, CASPL | ➖ |
-| CCMN (imm) | ➖ |
-| CCMN (reg) | ➖ |
-| CCMP (imm) | ➖ |
-| CCMP (reg) | ➖ |
 | CSEL | ✅ |
 | CSINC <ul><li>CINC, CSET</li></ul>| ✅ |
 | CSINV <ul><li> CINV, CSETM</li></ul>| ✅ |
@@ -261,7 +257,21 @@ Let's finish the others before getting to these..
 | SM4EKEY | ➖ |
 
 
-## ❓ System/security/processor state instructions
+## Processor State Instructions
+These are just instructions that specifically deal with
+processor state. Other ones in other categories modify flags.
+| Instructions | Status |
+| ------------ | :-------:|
+| CCMN (imm) | ➖ |
+| CCMN (reg) | ➖ |
+| CCMP (imm) | ➖ |
+| CCMP (reg) | ➖ |
+| CFINV | ➖ |
+| RMIF | ➖ |
+| SETF8, SETF16 | ➖ |
+
+
+## ❓ System/security Instructions
 Some of these require us to model processor exceptions, privileges etc.
 Not sure if we're doing that.
 | Instructions | Status |
@@ -273,12 +283,10 @@ Not sure if we're doing that.
 | BLRAA, BLRAAZ, BLRAB, BLRABZ | ➖ |
 | BRAA, BRAAZ, BRAB, BRABZ | ➖ |
 | BTI | ➖ |
-| CFINV | ➖ |
 | CLREX | ➖ |
 | ERET | ➖ |
 | ERETAA, ERETAB | ➖ |
 | GMI | ➖ |
-| HLT | ➖ |
 | HVC | ➖ |
 | IRG | ➖ |
 | LDG | ➖ |
@@ -300,8 +308,6 @@ Not sure if we're doing that.
 | PFRM (reg) | ➖ |
 | PFRM (unscaled offset) | ➖ |
 | RETAA, RETAB | ➖ |
-| RMIF | ➖ |
-| SETF8, SETF16 | ➖ |
 | SMC | ➖ |
 | STTR | ➖ |
 | STTRB | ➖ |
@@ -356,6 +362,7 @@ Not sure how to implement these in Primus Lisp.
 | DCPS2 | ➖ |
 | DCPS3 | ➖ |
 | DRPS | ➖ |
+| HLT | ➖ |
 
 
 ## ❌ FP/Vector/SIMD instructions
