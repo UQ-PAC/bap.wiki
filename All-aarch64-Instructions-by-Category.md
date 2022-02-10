@@ -266,8 +266,8 @@ processor state. Other ones in other categories modify flags.
 | CCMN (reg) | ➖ |
 | CCMP (imm) | ➖ |
 | CCMP (reg) | ➖ |
-| CFINV | ➖ |
-| RMIF | ➖ |
+| CFINV | ❓ |
+| RMIF | ❓ |
 | SETF8, SETF16 | ➖ |
 
 
