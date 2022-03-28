@@ -262,13 +262,13 @@ These are just instructions that specifically deal with
 processor state. Other ones in other categories modify flags.
 | Instructions | Status |
 | ------------ | :-------:|
-| CCMN (imm) | ➖ |
-| CCMN (reg) | ➖ |
-| CCMP (imm) | ➖ |
-| CCMP (reg) | ➖ |
+| CCMN (imm) | ✅ |
+| CCMN (reg) | ✅ |
+| CCMP (imm) | ✅ |
+| CCMP (reg) | ✅ |
 | CFINV | ❓ |
 | RMIF | ❓ |
-| SETF8, SETF16 | ➖ |
+| SETF8, SETF16 | ❓ |
 
 
 ## ❓ System/security Instructions
