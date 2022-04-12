@@ -133,11 +133,11 @@ implementing the top-level dot points.
 | AND (imm) | ✅ |
 | AND (shift) | ✅ |
 | ANDS (imm) <ul><li> TST (imm)</li></ul>| 🔜 |
-| ANDS (shift) <ul><li> TST (shift)</li></ul>| ➖ |
-| ASRV <ul><li> ASR (reg)</li></ul>| ➖ |
+| ANDS (shift) <ul><li> TST (shift)</li></ul>| 🔜 |
+| ASRV <ul><li> ASR (reg)</li></ul>| 🔜 |
 | BFM <ul><li>BFC, BFI, BFXIL</li></ul>| ➖ |
-| BIC (shift) | ➖ |
-| BICS (shift) | ➖ |
+| BIC (shift) | 🔜 |
+| BICS (shift) | 🔜 |
 | CLS | ➖ |
 | CLZ | ➖ |
 | EON (shift) | ➖ |
