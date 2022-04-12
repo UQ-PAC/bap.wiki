@@ -139,9 +139,9 @@ implementing the top-level dot points.
 | BIC (shift) | 🔜 |
 | BICS (shift) | 🔜 |
 | CLS | ➖ |
-| CLZ | ➖ |
+| CLZ | ✅ |
 | EON (shift) | ➖ |
-| EOR (imm) | ✅ |
+| EOR (imm) | c |
 | EOR (shift) | ✅ |
 | EXTR <ul><li> ROR (imm)</li></ul>| ➖ |
 | LSLV <ul><li> LSL (reg)</li></ul>| ➖ |
@@ -211,9 +211,9 @@ implementing the top-level dot points.
 ## Other atomic operations
 | Instructions | Status |
 | ------------ | :-------:|
-| CAS, CASA, CASAL, CASL | ➖ |
-| CASB, CASAB, CASALB, CASLB | ➖ |
-| CASH, CASAH, CASALH, CASLH | ➖ |
+| CAS, CASA, CASAL, CASL | ✅ |
+| CASB, CASAB, CASALB, CASLB | ✅ |
+| CASH, CASAH, CASALH, CASLH | ✅ |
 | CASP, CASPA, CASPAL, CASPL | ➖ |
 | CSEL | ✅ |
 | CSINC <ul><li>CINC, CSET</li></ul>| ✅ |
@@ -266,9 +266,9 @@ processor state. Other ones in other categories modify flags.
 | CCMN (reg) | ✅ |
 | CCMP (imm) | ✅ |
 | CCMP (reg) | ✅ |
-| CFINV | ❓ |
-| RMIF | ❓ |
-| SETF8, SETF16 | ❓ |
+| CFINV | ✅ |
+| RMIF | ✅ |
+| SETF8, SETF16 | ✅ |
 
 
 ## ❓ System/security Instructions
