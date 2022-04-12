@@ -257,7 +257,7 @@ Let's finish the others before getting to these..
 | SM4EKEY | ➖ |
 
 
-## ✅+❓ Processor State Instructions
+## ✅ Processor State Instructions
 These are just instructions that specifically deal with
 processor state. Other ones in other categories modify flags.
 | Instructions | Status |
