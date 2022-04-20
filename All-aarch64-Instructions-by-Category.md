@@ -135,7 +135,7 @@ implementing the top-level dot points.
 | ANDS (imm) <ul><li> TST (imm)</li></ul>| 🔜 |
 | ANDS (shift) <ul><li> TST (shift)</li></ul>| 🔜 |
 | ASRV <ul><li> ASR (reg)</li></ul>| 🔜 |
-| BFM <ul><li>BFC, BFI, BFXIL</li></ul>| ➖ |
+| BFM <ul><li>BFC, BFI, BFXIL</li></ul>|  🔜 |
 | BIC (shift) | 🔜 |
 | BICS (shift) | 🔜 |
 | CLS | ➖ |
@@ -153,7 +153,7 @@ implementing the top-level dot points.
 | REV <ul><li> REV64</li></ul>| ➖ |
 | REV16 | ➖ |
 | REV32 | ➖ |
-| RORV <ul><li> ROR (reg)</li></ul>| ➖ |
+| RORV <ul><li> ROR (reg)</li></ul>|  🔜 |
 | SBFM <ul><li> ASR (imm), SBFIZ, SBFX, SXTB, SXTH, SXTW</li></ul>| ✅ |
 | UBFM <ul><li> LSL (imm), LSR (imm), UBFIZ, UBFX, UXTB, UXTH</li></ul>| ✅ |
 
