@@ -132,12 +132,12 @@ implementing the top-level dot points.
 | ------------ | :-------:|
 | AND (imm) | ✅ |
 | AND (shift) | ✅ |
-| ANDS (imm) <ul><li> TST (imm)</li></ul>| 🔜 |
-| ANDS (shift) <ul><li> TST (shift)</li></ul>| 🔜 |
-| ASRV <ul><li> ASR (reg)</li></ul>| 🔜 |
+| ANDS (imm) <ul><li> TST (imm)</li></ul>| ✅ |
+| ANDS (shift) <ul><li> TST (shift)</li></ul>| ✅ |
+| ASRV <ul><li> ASR (reg)</li></ul>| ✅ |
 | BFM <ul><li>BFC, BFI, BFXIL</li></ul>| ➖ |
-| BIC (shift) | 🔜 |
-| BICS (shift) | 🔜 |
+| BIC (shift) | ✅ |
+| BICS (shift) | ✅ |
 | CLS | ➖ |
 | CLZ | ✅ |
 | EON (shift) | ➖ |
@@ -150,7 +150,7 @@ implementing the top-level dot points.
 | ORR (imm) <ul><li> MOV (bitmask imm)</li></ul>| ✅ |
 | ORR (shift) <ul><li> MOV (reg)</li></ul>| ✅ |
 | RBIT | ➖ |
-| REV <ul><li> REV64</li></ul>| ➖ |
+| REV <ul><li> REV64</li></ul>| ✅  |
 | REV16 | ➖ |
 | REV32 | ➖ |
 | RORV <ul><li> ROR (reg)</li></ul>| ➖ |
