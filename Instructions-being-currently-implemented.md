@@ -58,8 +58,8 @@
 | ----------- | :----: | -------- |
 | MOVIv4i32 | :heavy_minus_sign: | |
 | MOVIv8b_ns | :heavy_minus_sign: | |
-| REV16Wr | :heavy_minus_sign: | |
-| REVWr | :heavy_minus_sign: | |
+| REV16Wr | ✔️ | |
+| REVWr | ✔️ | |
 | STPQi | :heavy_minus_sign: | |
 | STPWi | :heavy_minus_sign: | |
 | STRBBpost | :heavy_minus_sign: | |
