@@ -26,8 +26,8 @@
 [@klakelyn](https://github.com/klakelyn)
 | Instruction | Status | Comments |
 | ----------- | :----: | -------- |
-| INSvi32gpr | :heavy_minus_sign: | |
-| INSvi32lane | :heavy_minus_sign: | |
+| INSvi32gpr | ✔️ | |
+| INSvi32lane | ✔️ | |
 | LD2Twov16b_POST | :heavy_minus_sign: | |
 | LDPQi | :heavy_minus_sign: | |
 | LDPSi | :heavy_minus_sign: | |
