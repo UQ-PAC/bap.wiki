@@ -10,11 +10,11 @@
 | ADDXrx | :heavy_minus_sign: | |
 | ADDXrx64 | :heavy_minus_sign: | |
 | ADR | :heavy_minus_sign: | |
-| ANDSWrs | :heavy_minus_sign: | |
-| ANDSXri | :heavy_minus_sign: | |
-| ANDSXrs | :heavy_minus_sign: | |
+| ANDSWrs | ✔️ | |
+| ANDSXri | ✔️ | |
+| ANDSXrs | ✔️ | |
 | ANDv8i8 | :heavy_minus_sign: | |
-| BICSWrs | :heavy_minus_sign: | |
+| BICSWrs | ✔️ | |
 | BRK | :heavy_minus_sign: | |
 | EORv16i8 | :heavy_minus_sign: | |
 | EORv8i8 | :heavy_minus_sign: | |
