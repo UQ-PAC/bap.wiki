@@ -405,8 +405,8 @@ but let me know if I'm wrong.
 | EOR (vec) | ➖ |
 | EXT | ➖ |
 | ***everything starting with F*** | ➖ |
-| INS (element) <ul><li> MOV (element)</li></ul>| ➖ |
-| INS (general) <ul><li> MOV (from general)</li></ul>| ➖ |
+| INS (element) <ul><li> MOV (element)</li></ul>| ✅ |
+| INS (general) <ul><li> MOV (from general)</li></ul>| ✅ |
 | LD1 (multiple structures) | ➖ |
 | LD1 (single structure) | ➖ |
 | LD1R | ➖ |
