@@ -31,7 +31,7 @@
 | LD2Twov16b_POST | :heavy_minus_sign: | |
 | LDPQi | :heavy_minus_sign: | |
 | LDPSi | :heavy_minus_sign: | |
-| LDPWi | :heavy_minus_sign: | |
+| LDPWi | ✔️ | |
 | LDRBBpost | :heavy_minus_sign: | |
 | LDRBBpre | :heavy_minus_sign: | |
 | LDRBBroW | :heavy_minus_sign: | |
