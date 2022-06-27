@@ -1,13 +1,13 @@
 [@DukMastaaa](https://github.com/dukmastaaa)
 | Instruction | Status | Comments |
 | ----------- | :----: | -------- |
-| ADDSWri | :heavy_minus_sign: | |
-| ADDSWrs | :heavy_minus_sign: | |
-| ADDSXri | :heavy_minus_sign: | |
-| ADDSXrs | :heavy_minus_sign: | |
+| ADDSWri | ✔️ | |
+| ADDSWrs | ✔️ | |
+| ADDSXri | ✔️ | |
+| ADDSXrs | ✔️ | |
 | ADDv2i32 | :heavy_minus_sign: | |
-| ADDWrx | :heavy_minus_sign: | |
-| ADDXrx | :heavy_minus_sign: | |
+| ADDWrx | ✔️ | |
+| ADDXrx | ✔️ | |
 | ADDXrx64 | :heavy_minus_sign: | |
 | ADR | :heavy_minus_sign: | |
 | ANDSWrs | ✔️ | |
@@ -77,5 +77,5 @@
 | STRXroW | :heavy_minus_sign: | |
 | STURDi | :heavy_minus_sign: | |
 | STURQi | :heavy_minus_sign: | |
-| SUBSXrx | :heavy_minus_sign: | |
-| SUBXrx | :heavy_minus_sign: | |
+| SUBSXrx | ✔️ | |
+| SUBXrx | ✔️ | |
