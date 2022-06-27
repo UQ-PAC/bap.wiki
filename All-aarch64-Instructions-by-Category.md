@@ -163,13 +163,13 @@ implementing the top-level dot points.
 | ------------ | :-------:|
 | ADC | ➖ |
 | ADCS | ➖ |
-| ADD (ext) | ➖ |
+| ADD (ext) | :white_check_mark: |
 | ADD (imm) <ul><li> MOV (to/fro SP)</li></ul>| ✅ |
 | ADD (shift) | ✅ |
 | ADDG | ➖ |
-| ADDS (ext) <ul><li> CMN (ext)</li></ul> | ➖ |
-| ADDS (imm) <ul><li> CMN (imm)</li></ul>| ➖ |
-| ADDS (shift) <ul><li> CMN (shift)</li></ul>| ➖ |
+| ADDS (ext) <ul><li> CMN (ext)</li></ul> | :white_check_mark: |
+| ADDS (imm) <ul><li> CMN (imm)</li></ul>| :white_check_mark: |
+| ADDS (shift) <ul><li> CMN (shift)</li></ul>| :white_check_mark: |
 | ADR | ➖ |
 | ADRP | ✅ |
 | MADD <ul><li> MUL</li></ul>| ✅ |
@@ -179,7 +179,7 @@ implementing the top-level dot points.
 | SDIV | ✅ |
 | SMADDL <ul><li> SMULL</li></ul>| ➖ |
 | SMSUBL <ul><li> SMNEGL</li></ul>| ➖ |
-| SUB (ext) | 🔜 |
+| SUB (ext) | :white_check_mark: |
 | SUB (imm) | ✅ |
 | SUB (shift) <ul><li> NEG (shift)</li></ul>| ✅ |
 | SUBP | ➖ |
