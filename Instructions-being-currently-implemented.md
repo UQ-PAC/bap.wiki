@@ -9,7 +9,7 @@
 | ADDWrx | ✔️ | |
 | ADDXrx | ✔️ | |
 | ADDXrx64 | :heavy_minus_sign: | |
-| ADR | :heavy_minus_sign: | |
+| ADR | ✔️ | |
 | ANDSWrs | ✔️ | |
 | ANDSXri | ✔️ | |
 | ANDSXrs | ✔️ | |
