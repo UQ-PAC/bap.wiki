@@ -58,8 +58,8 @@ implementing the top-level dot points.
 | LDR (reg) | 🔜 |
 | LDRB (imm) | 🔜 |
 | LDRB (reg) | 🔜 |
-| LDRH (imm) | ➖ |
-| LDRH (reg) | ➖ |
+| LDRH (imm) | 🔜 |
+| LDRH (reg) | 🔜 |
 | LDRSB (imm) | ➖ |
 | LDRSB (reg) | ➖ |
 | LDRSH (imm) | ➖ |
@@ -410,7 +410,7 @@ but let me know if I'm wrong.
 | LD1 (multiple structures) | ➖ |
 | LD1 (single structure) | ➖ |
 | LD1R | ➖ |
-| LD2 (multiple structures) | ➖ |
+| LD2 (multiple structures) | 🔜 |
 | LD2 (single structure) | ➖ |
 | LD2R | ➖ |
 | LD3 (multiple structures) | ➖ |
@@ -421,9 +421,9 @@ but let me know if I'm wrong.
 | LD4R | ➖ |
 | LDNP (SIMD&FP) | ➖ |
 | LDP (SIMD&FP) | ➖ |
-| LDR (imm, SIMD&FP) | ➖ |
+| LDR (imm, SIMD&FP) | 🔜 |
 | LDR (literal, SIMD&FP) | ➖ |
-| LDR (reg, SIMD&FP) | ➖ |
+| LDR (reg, SIMD&FP) | 🔜  |
 | LDUR (SIMD&FP) | ➖ |
 | MLA (by element) | ➖ |
 | MLA (vec) | ➖ |
