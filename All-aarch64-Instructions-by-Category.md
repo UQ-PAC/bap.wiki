@@ -170,7 +170,7 @@ implementing the top-level dot points.
 | ADDS (ext) <ul><li> CMN (ext)</li></ul> | ✅ |
 | ADDS (imm) <ul><li> CMN (imm)</li></ul>| ✅ |
 | ADDS (shift) <ul><li> CMN (shift)</li></ul>| ✅ |
-| ADR | ➖ |
+| ADR | ✅ |
 | ADRP | ✅ |
 | MADD <ul><li> MUL</li></ul>| ✅ |
 | MSUB <ul><li> MNEG</li></ul>| ✅ |
