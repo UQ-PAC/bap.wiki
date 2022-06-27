@@ -32,9 +32,9 @@
 | LDPQi | :heavy_minus_sign: | |
 | LDPSi | :heavy_minus_sign: | |
 | LDPWi | ✔️ | |
-| LDRBBpost | :heavy_minus_sign: | |
-| LDRBBpre | :heavy_minus_sign: | |
-| LDRBBroW | :heavy_minus_sign: | |
+| LDRBBpost | ✔️ | |
+| LDRBBpre | ✔️ | |
+| LDRBBroW | ✔️ | |
 | LDRDui | :heavy_minus_sign: | |
 | LDRHHroW | :heavy_minus_sign: | |
 | LDRHHroX | :heavy_minus_sign: | |
