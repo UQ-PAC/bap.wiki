@@ -49,9 +49,9 @@
 | LDURDi | ✔️ | |
 | LDURWi | ✔️ | |
 | LDURXi | ✔️ | |
-| LSLVWr | :heavy_minus_sign: | |
-| LSLVXr | :heavy_minus_sign: | |
-| LSRVWr | :heavy_minus_sign: | |
+| LSLVWr | ✔️ | |
+| LSLVXr | ✔️ | |
+| LSRVWr | ✔️ | |
 
 [@Thomas-Malcolm](https://github.com/Thomas-Malcolm)
 | Instruction | Status | Comments |
