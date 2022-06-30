@@ -55,7 +55,7 @@ implementing the top-level dot points.
 | LDPSW | ➖ |
 | LDR (imm) | 🔜 |
 | LDR (literal) | ➖ |
-| LDR (reg) | 🔜 |
+| LDR (reg) | ✅ |
 | LDRB (imm) | 🔜 |
 | LDRB (reg) | 🔜 |
 | LDRH (imm) | 🔜 |
