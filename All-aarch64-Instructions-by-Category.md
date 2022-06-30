@@ -82,7 +82,7 @@ implementing the top-level dot points.
 | LDUMIN, LDUMINA, LDUMINAL, LDUMINL <ul><li> STUMIN, STUMINL</ul></li>| ➖ |
 | LDUMINB, LDUMINAB, LDUMINALB, LDUMINLB <ul><li> STUMINB, STUMINLB</ul></li>| ➖ |
 | LDUMINH, LDUMINAH, LDUMINALH, LDUMINLH <ul><li> STUMINH, STUMINLH</ul></li>| ➖ |
-| LDUR | ➖ |
+| LDUR | ✅ |
 | LDURB | ➖ |
 | LDURH | ➖ |
 | LDURSB | ➖ |
