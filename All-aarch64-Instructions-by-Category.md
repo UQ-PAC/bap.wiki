@@ -66,7 +66,7 @@ implementing the top-level dot points.
 | LDRSH (reg) | ➖ |
 | LDRSW (imm) | ➖ |
 | LDRSW (literal) | ➖ |
-| LDRSW (reg) | ➖ |
+| LDRSW (reg) | ✅ |
 | LDSET, LDSETA, LDSETAL, LDSETL <ul><li> STSET, STSETL</ul></li>| ➖ |
 | LDSETB, LDSETAB, LDSETALB, LDSETLB <ul><li> STSETB, STSETLB</ul></li>| ➖ |
 | LDSETH, LDSETAH, LDSETALH, LDSETLH <ul><li> STSETH, STSETLH</ul></li>| ➖ |
