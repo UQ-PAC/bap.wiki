@@ -112,10 +112,10 @@ implementing the top-level dot points.
 | STLXRB | ➖ |
 | STLXRH | ➖ |
 | STNP | ➖ |
-| STP | 🔜 |
-| STR (imm) | 🔜 |
-| STR (reg) | 🔜 |
-| STRB (imm) | 🔜 |
+| STP | ✅ |
+| STR (imm) | ✅  |
+| STR (reg) |  ✅  |
+| STRB (imm) |  ✅ |
 | STRB (reg) | ➖ |
 | STRH (imm) | ➖ |
 | STRH (reg) | ➖ |
@@ -502,10 +502,10 @@ but let me know if I'm wrong.
 | ST4 (multiple structures) | ➖ |
 | ST4 (single structure) | ➖ |
 | STNP (SIMD&FP) | ➖ |
-| STP (SIMD&FP) | ➖ |
-| STR (imm, SIMD&FP) | ➖ |
-| STR (REG, SIMD&FP) | ➖ |
-| STUR (SIMD&FP) | ➖ |
+| STP (SIMD&FP) |  ✅  |
+| STR (imm, SIMD&FP) |  ✅  |
+| STR (REG, SIMD&FP) |  ✅  |
+| STUR (SIMD&FP) |  ✅  |
 | SUB (vec) | ➖ |
 | SUBHN, SUBHN2 | ➖ |
 | SUQADD | ➖ |
