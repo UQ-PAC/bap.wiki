@@ -79,3 +79,12 @@
 | STURQi | ✔️ | |
 | SUBSXrx | ✔️ | |
 | SUBXrx | ✔️ | |
+
+
+| Instruction | Status | Comments |
+| ----------- | :----: | -------- |
+| UMADDLrrr | :heavy_minus_sign: | |
+| UMULHrr | :heavy_minus_sign: | |
+| SMADDLrrr | :heavy_minus_sign: | |
+| SMNEGLrrr | :heavy_minus_sign: | |
+| SMULHrr | :heavy_minus_sign: | |
