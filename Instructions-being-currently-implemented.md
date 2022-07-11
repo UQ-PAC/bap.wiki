@@ -56,8 +56,8 @@
 [@Thomas-Malcolm](https://github.com/Thomas-Malcolm)
 | Instruction | Status | Comments |
 | ----------- | :----: | -------- |
-| MOVIv4i32 | :heavy_minus_sign: | |
-| MOVIv8b_ns | :heavy_minus_sign: | |
+| MOVIv4i32 | ✔️ | |
+| MOVIv8b_ns | ✔️ | |
 | REV16Wr | ✔️ | |
 | REVWr | ✔️ | |
 | STPQi | ✔️ | |
@@ -83,8 +83,8 @@
 
 | Instruction | Status | Comments |
 | ----------- | :----: | -------- |
-| UMADDLrrr | :heavy_minus_sign: | |
-| UMULHrr | :heavy_minus_sign: | |
-| SMADDLrrr | :heavy_minus_sign: | |
-| SMNEGLrrr | :heavy_minus_sign: | |
-| SMULHrr | :heavy_minus_sign: | |
+| UMADDLrrr | ✔️ | |
+| UMULHrr | ✔️ | |
+| SMADDLrrr | ✔️ | |
+| SMNEGLrrr | ✔️| |
+| SMULHrr | ✔️ | |
