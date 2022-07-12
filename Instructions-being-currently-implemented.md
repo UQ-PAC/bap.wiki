@@ -5,21 +5,21 @@
 | ADDSWrs | ✔️ | |
 | ADDSXri | ✔️ | |
 | ADDSXrs | ✔️ | |
-| ADDv2i32 | :heavy_minus_sign: | |
+| ADDv2i32 | ✔️ | |
 | ADDWrx | ✔️ | |
 | ADDXrx | ✔️ | |
-| ADDXrx64 | :heavy_minus_sign: | |
+| ADDXrx64 | ✔️ | |
 | ADR | ✔️ | |
 | ANDSWrs | ✔️ | |
 | ANDSXri | ✔️ | |
 | ANDSXrs | ✔️ | |
-| ANDv8i8 | :heavy_minus_sign: | |
+| ANDv8i8 | ✔️ | |
 | BICSWrs | ✔️ | |
-| BRK | :heavy_minus_sign: | |
-| EORv16i8 | :heavy_minus_sign: | |
-| EORv8i8 | :heavy_minus_sign: | |
-| EXTRWrri | :heavy_minus_sign: | |
-| EXTv16i8 | :heavy_minus_sign: | |
+| BRK | ✔️ | |
+| EORv16i8 | ✔️ | |
+| EORv8i8 | ✔️ | |
+| EXTRWrri | ✔️ | |
+| EXTv16i8 | ✔️ | |
 | FMOVSWr | :heavy_minus_sign: | |
 | FMOVWSr | :heavy_minus_sign: | |
 
@@ -28,7 +28,7 @@
 | ----------- | :----: | -------- |
 | INSvi32gpr | ✔️ | |
 | INSvi32lane | ✔️ | |
-| LD2Twov16b_POST | :heavy_minus_sign: | |
+| LD2Twov16b_POST | ✔️ | making primitive |
 | LDPQi | ✔️ | |
 | LDPSi | ✔️ | |
 | LDPWi | ✔️ | |
