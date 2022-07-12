@@ -88,3 +88,16 @@
 | SMADDLrrr | ✔️ | |
 | SMNEGLrrr | ✔️| |
 | SMULHrr | ✔️ | |
+| LDPXpre |  | |
+| PDRBBpre |  | |
+| LDRXpost |  | |
+| LDRXpre|  | |
+| LDURHHi |  | |
+| MOVNWi |  | |
+| SMADDLrrr |  | |
+| UMULHrr |  | |
+| UBFMWri |  | |
+| SMPLW |  | |
+| RBITXr |  | |
+| REVXr |  | |
+| SBFMWri |  | |
