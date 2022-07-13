@@ -95,7 +95,7 @@
 | BFMWri   |        |          |
 | BICXrs   |        |          |
 | LDURHHi  |   ✔️     |          |
-| RBITXr   |        |          |
+| RBITXr   |    ✔️     |          |
 | SBFMWri  |        |          |
 | SWPLW    |        |          |
 | UBFMWri  |        |          |
@@ -223,13 +223,13 @@
 | LDRSWpost      |          |
 | LDRWpost       |          |
 | LDRWpre        |          |
-| LDURSBWi       |     ✔️     |
+| LDURSBWi       |     ✔️   |
 | MOVID          |          |
 | MOVIv2d_ns     |          |
 | MVNIv2i32      |          |
 | MVNIv2s_msl    |          |
 | ORRv16i8       |          |
-| RBITXr         |          |
+| RBITXr         |     ✔️   |
 | SCVTFUWDri     |          |
 | SCVTFUXDri     |          |
 | SHLd           |          |
