@@ -92,7 +92,7 @@
 | SMNEGLrrr | ✔️| |
 | SMULHrr | ✔️ | |
 | LDPXpre | ✔️ | |
-| BFMWri   |        |          |
+| BFMWri   |    ~    | won't pass veri `bfm x0, x1, #15, #17`   |
 | BICXrs   |        |          |
 | LDURHHi  |   ✔️     |          |
 | RBITXr   |    ✔️     |          |
