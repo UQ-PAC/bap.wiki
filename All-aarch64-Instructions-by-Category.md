@@ -149,7 +149,7 @@ implementing the top-level dot points.
 | ORN (shift) <ul><li> MVN</li></ul>| ✅ |
 | ORR (imm) <ul><li> MOV (bitmask imm)</li></ul>| ✅ |
 | ORR (shift) <ul><li> MOV (reg)</li></ul>| ✅ |
-| RBIT | ➖ |
+| RBIT | ✅ |
 | REV <ul><li> REV64</li></ul>| ✅  |
 | REV16 | ➖ |
 | REV32 | ➖ |
