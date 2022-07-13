@@ -94,7 +94,7 @@
 | LDPXpre | ✔️ | |
 | BFMWri   |        |          |
 | BICXrs   |        |          |
-| LDURHHi  |        |          |
+| LDURHHi  |   ✔️     |          |
 | RBITXr   |        |          |
 | SBFMWri  |        |          |
 | SWPLW    |        |          |
@@ -223,7 +223,7 @@
 | LDRSWpost      |          |
 | LDRWpost       |          |
 | LDRWpre        |          |
-| LDURSBWi       |          |
+| LDURSBWi       |     ✔️     |
 | MOVID          |          |
 | MOVIv2d_ns     |          |
 | MVNIv2i32      |          |
