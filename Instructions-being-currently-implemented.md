@@ -82,7 +82,7 @@
 | SUBSXrx | ✔️ | |
 | SUBXrx | ✔️ | |
 
-### For empty binary
+### For empty binary (bap veri)
 
 | Instruction | Status | Comments |
 | ----------- | :----: | -------- |
@@ -91,11 +91,13 @@
 | SMADDLrrr | ✔️ | |
 | SMNEGLrrr | ✔️| |
 | SMULHrr | ✔️ | |
-| LDPXpre |  | |
-| PDRBBpre |  | |
-| LDRXpost |  | |
-| LDRXpre|  | |
+| LDPXpre | ✔️ | |
+| Bcc |  | |
 | LDURHHi |  | |
+| UMULHrr |  | |
+| RBITXr |  | |
+| REVXr |  | |
+| SBFMWri |  | |
 | MOVNWi |  | |
 | SMADDLrrr |  | |
 | UMULHrr |  | |
