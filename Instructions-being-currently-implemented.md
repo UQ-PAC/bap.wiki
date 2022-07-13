@@ -93,13 +93,10 @@
 | SMULHrr | ✔️ | |
 | LDPXpre | ✔️ | |
 | LDURHHi |  | |
-| UMULHrr |  | |
 | RBITXr |  | |
 | REVXr |  | |
 | SBFMWri |  | |
 | MOVNWi |  | |
-| SMADDLrrr |  | |
-| UMULHrr |  | |
 | UBFMWri |  | |
 | SMPLW |  | |
 | RBITXr |  | |
