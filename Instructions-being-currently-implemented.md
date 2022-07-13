@@ -92,7 +92,6 @@
 | SMNEGLrrr | ✔️| |
 | SMULHrr | ✔️ | |
 | LDPXpre | ✔️ | |
-| Bcc |  | |
 | LDURHHi |  | |
 | UMULHrr |  | |
 | RBITXr |  | |
