@@ -84,10 +84,10 @@ implementing the top-level dot points.
 | LDUMINH, LDUMINAH, LDUMINALH, LDUMINLH <ul><li> STUMINH, STUMINLH</ul></li>| ➖ |
 | LDUR | ✅ |
 | LDURB | ✅ |
-| LDURH | ➖ |
-| LDURSB | ➖ |
-| LDURSH | ➖ |
-| LDURSW | ➖ |
+| LDURH | ✅ |
+| LDURSB | ✅ |
+| LDURSH | ✅ |
+| LDURSW | ✅ |
 | LDXP | ➖ |
 | LDXR | ➖ |
 | LDXRB | ➖ |
@@ -177,8 +177,8 @@ implementing the top-level dot points.
 | SBC <ul><li> NGC</li></ul>| ➖ |
 | SBCS <ul><li> NGCS</li></ul>| ➖ |
 | SDIV | ✅ |
-| SMADDL <ul><li> SMULL</li></ul>| ➖ |
-| SMSUBL <ul><li> SMNEGL</li></ul>| ➖ |
+| SMADDL <ul><li> SMULL</li></ul>| ✅ |
+| SMSUBL <ul><li> SMNEGL</li></ul>|  ✅ |
 | SUB (ext) | ✅ |
 | SUB (imm) | ✅ |
 | SUB (shift) <ul><li> NEG (shift)</li></ul>| ✅ |
@@ -188,9 +188,9 @@ implementing the top-level dot points.
 | SUBS (imm) <ul><li> CMP (imm)</li></ul>| ✅ |
 | SUBS (shift) <ul><li> CMP (shift), NEGS</li></ul>| ✅ |
 | UDIV | ✅ |
-| UMADDL <ul><li> UMULL</li></ul>| ➖ |
-| UMSUBL <ul><li> UMNEGL</li></ul>| ➖ |
-| UMULH | ➖ |
+| UMADDL <ul><li> UMULL</li></ul>| ✅ |
+| UMSUBL <ul><li> UMNEGL</li></ul>| ✅ |
+| UMULH | ✅ |
 
 
 ## ✅ Branch instructions
