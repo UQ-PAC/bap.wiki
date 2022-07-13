@@ -92,16 +92,21 @@
 | SMNEGLrrr | ✔️| |
 | SMULHrr | ✔️ | |
 | LDPXpre | ✔️ | |
-| LDURHHi |  | |
-| RBITXr |  | |
-| REVXr |  | |
-| SBFMWri |  | |
-| MOVNWi |  | |
-| UBFMWri |  | |
-| SMPLW |  | |
-| RBITXr |  | |
-| REVXr |  | |
-| SBFMWri |  | |
+| BFMWri   |        |          |
+| BICXrs   |        |          |
+| Bcc      |        |          |
+| CLZXr    |        |          |
+| CSELWr   |        |          |
+| CSELXr   |        |          |
+| CSINCWr  |        |          |
+| CSINCXr  |        |          |
+| LDURHHi  |        |          |
+| MOVNWi   |        |          |
+| RBITXr   |        |          |
+| SBFMWri  |        |          |
+| SWPLW    |        |          |
+| UBFMWri  |        |          |
+
 
 ### For `libpthread.so`
 
