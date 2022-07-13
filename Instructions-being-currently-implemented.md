@@ -95,7 +95,6 @@
 | BFMWri   |        |          |
 | BICXrs   |        |          |
 | LDURHHi  |        |          |
-| MOVNWi   |        |          |
 | RBITXr   |        |          |
 | SBFMWri  |        |          |
 | SWPLW    |        |          |
