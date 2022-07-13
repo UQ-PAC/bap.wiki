@@ -94,12 +94,6 @@
 | LDPXpre | ✔️ | |
 | BFMWri   |        |          |
 | BICXrs   |        |          |
-| Bcc      |        |          |
-| CLZXr    |        |          |
-| CSELWr   |        |          |
-| CSELXr   |        |          |
-| CSINCWr  |        |          |
-| CSINCXr  |        |          |
 | LDURHHi  |        |          |
 | MOVNWi   |        |          |
 | RBITXr   |        |          |
