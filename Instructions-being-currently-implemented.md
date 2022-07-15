@@ -22,15 +22,15 @@
 | EORv8i8 | ✔️ | |
 | EXTRWrri | ✔️ | |
 | EXTv16i8 | ✔️ | |
-| FMOVSWr | :heavy_minus_sign: | |
-| FMOVWSr | :heavy_minus_sign: | |
+| FMOVSWr | :heavy_minus_sign: | deal with FP later |
+| FMOVWSr | :heavy_minus_sign: | as above |
 
 [@klakelyn](https://github.com/klakelyn)
 | Instruction | Status | Comments |
 | ----------- | :----: | -------- |
 | INSvi32gpr | ✔️ | |
 | INSvi32lane | ✔️ | |
-| LD2Twov16b_POST | ✔️ | making primitive |
+| LD2Twov16b_POST | ✔️ | |
 | LDPQi | ✔️ | |
 | LDPSi | ✔️ | |
 | LDPWi | ✔️ | |
