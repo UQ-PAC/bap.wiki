@@ -410,7 +410,7 @@ but let me know if I'm wrong.
 | LD1 (multiple structures) | ➖ |
 | LD1 (single structure) | ➖ |
 | LD1R | ➖ |
-| LD2 (multiple structures) | 🔜 |
+| LD2 (multiple structures) | ✅ |
 | LD2 (single structure) | ➖ |
 | LD2R | ➖ |
 | LD3 (multiple structures) | ➖ |
