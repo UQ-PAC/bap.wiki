@@ -407,16 +407,16 @@ but let me know if I'm wrong.
 | ***everything starting with F*** | ➖ |
 | INS (element) <ul><li> MOV (element)</li></ul>| ✅ |
 | INS (general) <ul><li> MOV (from general)</li></ul>| ✅ |
-| LD1 (multiple structures) | ➖ |
+| LD1 (multiple structures) | ✅ |
 | LD1 (single structure) | ➖ |
 | LD1R | ➖ |
 | LD2 (multiple structures) | ✅ |
 | LD2 (single structure) | ➖ |
 | LD2R | ➖ |
-| LD3 (multiple structures) | ➖ |
+| LD3 (multiple structures) | ✅ |
 | LD3 (single structure) | ➖ |
 | LD3R | ➖ |
-| LD4 (multiple structures) | ➖ |
+| LD4 (multiple structures) | ✅ |
 | LD4 (single structure) | ➖ |
 | LD4R | ➖ |
 | LDNP (SIMD&FP) | ➖ |
