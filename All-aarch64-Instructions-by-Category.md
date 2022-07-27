@@ -420,8 +420,8 @@ but let me know if I'm wrong.
 | LD4 (single structure) | ✅ |
 | LD4R | ✅ |
 | LDNP (SIMD&FP) | ➖ |
-| LDP (SIMD&FP) | 🔜 |
-| LDR (imm, SIMD&FP) | 🔜 |
+| LDP (SIMD&FP) | ✅ |
+| LDR (imm, SIMD&FP) | ✅ |
 | LDR (literal, SIMD&FP) | ➖ |
 | LDR (reg, SIMD&FP) | ✅ |
 | LDUR (SIMD&FP) | ✅ |
