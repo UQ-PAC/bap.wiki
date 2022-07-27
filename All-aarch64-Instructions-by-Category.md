@@ -144,8 +144,8 @@ implementing the top-level dot points.
 | EOR (imm) | c |
 | EOR (shift) | ✅ |
 | EXTR <ul><li> ROR (imm)</li></ul>| ➖ |
-| LSLV <ul><li> LSL (reg)</li></ul>| ➖ |
-| LSRV <ul><li> LSR (reg)</li></ul>| ➖ |
+| LSLV <ul><li> LSL (reg)</li></ul>| ✅ |
+| LSRV <ul><li> LSR (reg)</li></ul>| ✅ |
 | ORN (shift) <ul><li> MVN</li></ul>| ✅ |
 | ORR (imm) <ul><li> MOV (bitmask imm)</li></ul>| ✅ |
 | ORR (shift) <ul><li> MOV (reg)</li></ul>| ✅ |
@@ -153,7 +153,7 @@ implementing the top-level dot points.
 | REV <ul><li> REV64</li></ul>| ✅  |
 | REV16 | ➖ |
 | REV32 | ➖ |
-| RORV <ul><li> ROR (reg)</li></ul>| ➖ |
+| RORV <ul><li> ROR (reg)</li></ul>| ✅ |
 | SBFM <ul><li> ASR (imm), SBFIZ, SBFX, SXTB, SXTH, SXTW</li></ul>| ✅ |
 | UBFM <ul><li> LSL (imm), LSR (imm), UBFIZ, UBFX, UXTB, UXTH</li></ul>| ✅ |
 
