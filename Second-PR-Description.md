@@ -280,19 +280,18 @@ Instructions with interesting BIL output are listed below.
 
 ### Logical
 <details>
-<summary> <code>ADDv*i*</code>, <code>SUBv*i*</code>, <code>MULv*i*</code> </summary>
+<summary> <code>ANDv*i*</code>, <code>EORv*i*</code>, <code>NOTv*i*</code>, <code>ORRv*i*</code>, <code>ORNv*i*</code> </summary>
 
-**Note**: `+` has a higher precedence in the textual representation than `.`, so although the spacing in the BIL output below is misleading, the output is correct.
+These are done on the whole register `Vn`.
+
 ```
-Instruction: add v0.8h, v1.8h, v2.8h
-Opcode: 20 84 62 4e
+./lift_instruction.sh "not v0.16b, v1.16b"
+Instruction: not v0.16b, v1.16b
+Opcode: 20 58 20 6e
 {
-  V0 := 127:112[V1] + 127:112[V2].111:96[V1] + 111:96[V2].95:80[V1] +
-    95:80[V2].79:64[V1] + 79:64[V2].63:48[V1] + 63:48[V2].47:32[V1] +
-    47:32[V2].31:16[V1] + 31:16[V2].15:0[V1] + 15:0[V2]
+  V0 := ~V1
 }
 ```
-The rest are similar and only differ in the binary operation.
 </details>
 
 ### Misc. movement
