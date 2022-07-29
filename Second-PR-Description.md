@@ -20,9 +20,9 @@ A new Primus Lisp primitive, `(nth-reg-in-group sym n)`, returns the `n`th regis
 For example, `(nth-reg-in-group 'D0_D1_D2_D3 2)` returns `D2`.
 (:warning: there is a slight problem with the implementation, please see the notes on `CASP` below)
 
-## Instructions
+## Non-SIMD Instructions
 
-There are a lot of instructions implemented in this PR; these are sufficient to **fully lift** the [cntlm](http://cntlm.sourceforge.net/) binary (cross-compiled for aarch64), tested using the `--print-missing` option to `bap disassemble`.
+There are a lot of instructions implemented in this PR; these are sufficient to **fully lift** the [cntlm](http://cntlm.sourceforge.net/) binary (cross-compiled for aarch64), tested using the `--print-missing` option (#1410) to `bap disassemble`.
 
 Instructions added are listed here, with some containing the BIL code hidden under a collapsible menu.
 
@@ -216,20 +216,92 @@ Opcode: 20 04 c0 5a
 </details>
 
 <details>
-<summary> <code>ASRV*r</code>, <code>LSRV*r</code>, <code>LSLV*r</code>, <code>RORV*r</code>, <code>RBIT*r</code> </summary>
+<summary> <code>ASRV*r</code>, <code>LSRV*r</code>, <code>LSLV*r</code>, <code>RORV*r</code> </summary>
 
 Nothing special about these.
 </details>
 
-### Special
-- `BRK` which passes the label argument to a `intrinsic:software-breakpoint` call
+<details>
+<summary> <code>RBIT*r</code> </summary>
 
-### SIMD
+```
+Instruction: rbit w0, w1
+Opcode: 20 00 c0 5a
+{
+  R0 :=
+    0:0[R1].1:1[R1].2:2[R1].3:3[R1].4:4[R1].5:5[R1].6:6[R1].7:7[R1].8:8[R1].9:9[R1].10:10[R1].11:11[R1].12:12[R1].13:13[R1].14:14[R1].15:15[R1].16:16[R1].17:17[R1].18:18[R1].19:19[R1].20:20[R1].21:21[R1].22:22[R1].23:23[R1].24:24[R1].25:25[R1].26:26[R1].27:27[R1].28:28[R1].29:29[R1].30:30[R1].31:31[R1]
+}
+```
+</details>
+
+### Special
+<details>
+<summary> <code>BRK</code> </summary>
+
+This passes the label argument to a `software-breakpoint` intrinsic.
+
+```
+Instruction: brk 0xABCD
+Opcode: a0 79 35 d4
+{
+  intrinsic:x0 := 0xABCD
+  call(intrinsic:software-breakpoint)
+}
+```
+</details>
+
+## SIMD Instructions
 We use `.` to indicate one of `B`, `H`, `S`, `D`, `Q` instead of `*` to avoid name conflicts with existing non-SIMD macros.
 
-- `LD` for single and multiple structures
+### Arithmetic
+Here, we just reuse `*` to also indicate some number for element count or element size.
+
+<details>
+<summary> <code>ADDv*i*</code>, <code>SUBv*i*</code>, <code>MULv*i*</code> </summary>
+
+**Note**: `+` has a higher precedence in the textual representation than `.`, so although the spacing in the BIL output below is misleading, the output is correct.
+```
+Instruction: add v0.8h, v1.8h, v2.8h
+Opcode: 20 84 62 4e
+{
+  V0 := 127:112[V1] + 127:112[V2].111:96[V1] + 111:96[V2].95:80[V1] +
+    95:80[V2].79:64[V1] + 79:64[V2].63:48[V1] + 63:48[V2].47:32[V1] +
+    47:32[V2].31:16[V1] + 31:16[V2].15:0[V1] + 15:0[V2]
+}
+```
+The rest are similar and only differ in the binary operation.
+</details>
+
+### Loads
+This PR implements all of the SIMD load instructions except `LDNP`; see the PR diff for a full list.
+Instructions with interesting BIL output are listed below.
+
+...
+
+### Logical
+<details>
+<summary> <code>ADDv*i*</code>, <code>SUBv*i*</code>, <code>MULv*i*</code> </summary>
+
+**Note**: `+` has a higher precedence in the textual representation than `.`, so although the spacing in the BIL output below is misleading, the output is correct.
+```
+Instruction: add v0.8h, v1.8h, v2.8h
+Opcode: 20 84 62 4e
+{
+  V0 := 127:112[V1] + 127:112[V2].111:96[V1] + 111:96[V2].95:80[V1] +
+    95:80[V2].79:64[V1] + 79:64[V2].63:48[V1] + 63:48[V2].47:32[V1] +
+    47:32[V2].31:16[V1] + 31:16[V2].15:0[V1] + 15:0[V2]
+}
+```
+The rest are similar and only differ in the binary operation.
+</details>
+
+### Misc. movement
+
+### Store
+
+<!-- - `LD` for single and multiple structures
 - `LDR.ui`, `LDR.roX`, `LDP.i`, `LDUR.i`
 - elementwise `ADD`, `SUB`, `MUL`, `AND`, `EOR`, `NOT`, `ORR`, `ORN`
 - `INSvi32gpr`, `INSvi32lane`
 - some vector `MOVI` variants
-- `EXTv16i8`, `EXTv8i8`
+- `EXTv16i8`, `EXTv8i8` -->
