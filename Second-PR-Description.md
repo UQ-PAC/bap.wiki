@@ -285,7 +285,6 @@ Instructions with interesting BIL output are listed below.
 These are done on the whole register `Vn`.
 
 ```
-./lift_instruction.sh "not v0.16b, v1.16b"
 Instruction: not v0.16b, v1.16b
 Opcode: 20 58 20 6e
 {
