@@ -22,7 +22,7 @@ For example, `(nth-reg-in-group 'D0_D1_D2_D3 2)` returns `D2`.
 
 ## Non-SIMD Instructions
 
-There are a lot of instructions implemented in this PR; these are sufficient to fully lift the [cntlm](http://cntlm.sourceforge.net/) binary (cross-compiled for aarch64) except two `FMOV` variants. This was tested using the `--print-missing` option (#1410) to `bap disassemble`.
+There are a lot of instructions implemented in this PR; these are sufficient to fully lift the [cntlm](http://cntlm.sourceforge.net/) binary (cross-compiled for aarch64) except two `FMOV` variants. This was tested using the `--print-missing` option to `bap disassemble` (#1410).
 
 Instructions added are listed here, with some containing the BIL code hidden under a collapsible menu.
 
