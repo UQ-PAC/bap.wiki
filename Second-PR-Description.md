@@ -279,7 +279,7 @@ Instructions with interesting BIL output are listed below.
 <details>
 <summary> <code>LDNP.i</code> </summary>
 
-**Note**: as an instruction with non-temporal properties, LDNP relaxes the order of its memory accesses. This is represented as a call to a 'non-temporal-hint' intrinsic where the address is passed as a parameter.
+As an instruction with non-temporal properties, LDNP relaxes the order of its memory accesses. This is represented as a call to a 'non-temporal-hint' intrinsic where the address is passed as a parameter.
 
 ```
 Instruction: ldnp s0, s1, [x3, 4]
