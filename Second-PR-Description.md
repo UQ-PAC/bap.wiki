@@ -273,10 +273,28 @@ The rest are similar and only differ in the binary operation.
 </details>
 
 ### Loads
-This PR implements all of the SIMD load instructions except `LDNP`; see the PR diff for a full list.
+This PR implements all of the SIMD load instructions; see the PR diff for a full list.
 Instructions with interesting BIL output are listed below.
 
-...
+<details>
+<summary> <code>LDNP.i</code> </summary>
+
+**Note**: as an instruction with non-temporal properties, LDNP relaxes the order of its memory accesses. This is represented as a call to a 'non-temporal-hint' intrinsic where the address is passed as a parameter.
+
+```
+Instruction: ldnp s0, s1, [x3, 4]
+Opcode: 60 84 40 2c
+{
+  intrinsic:x0 := R3 + 4
+    call(intrinsic:non-temporal-hint)
+    V0 := high:96[V0].mem[R3 + 4, el]:u32
+    intrinsic:x0 := R3 + 8
+    call(intrinsic:non-temporal-hint)
+    V1 := high:96[V1].mem[R3 + 8, el]:u32
+}
+```
+
+</details>
 
 ### Logical
 <details>
