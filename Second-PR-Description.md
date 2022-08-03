@@ -286,14 +286,40 @@ Instruction: ldnp s0, s1, [x3, 4]
 Opcode: 60 84 40 2c
 {
   intrinsic:x0 := R3 + 4
-    call(intrinsic:non-temporal-hint)
-    V0 := high:96[V0].mem[R3 + 4, el]:u32
-    intrinsic:x0 := R3 + 8
-    call(intrinsic:non-temporal-hint)
-    V1 := high:96[V1].mem[R3 + 8, el]:u32
+  call(intrinsic:non-temporal-hint)
+  V0 := high:96[V0].mem[R3 + 4, el]:u32
+  intrinsic:x0 := R3 + 8
+  call(intrinsic:non-temporal-hint)
+  V1 := high:96[V1].mem[R3 + 8, el]:u32
 }
 ```
+</details>
 
+<details>
+<summary> <code>LD..v._POST</code> (e.g. <code>ld2 {v0.4s, v1.4s}, [x2], x3</code>)</summary>
+
+This instruction family receives register groups from LLVM like `CASP`.
+The BIL code separates each memory access individually to accurately model the interleaving done by the processor.
+This may not be ideal for generated code size -- advice on making such levels of detail toggleable would be appreciated.
+
+```
+Instruction: ld2 {v0.4s, v1.4s}, [x2], x3
+Opcode: 40 88 c3 4c
+{
+  #1 := mem[R2, el]:u32
+  #3 := mem[R2 + 4, el]:u32
+  #5 := #1.mem[R2 + 8, el]:u32
+  #7 := #3.mem[R2 + 0xC, el]:u32
+  #9 := #5.mem[R2 + 0x10, el]:u32
+  #11 := #7.mem[R2 + 0x14, el]:u32
+  #13 := #9.mem[R2 + 0x18, el]:u32
+  #15 := #11.mem[R2 + 0x1C, el]:u32
+  V0 := #13
+  V1 := #15
+  R2 := R2 + R3
+}
+```
+Similar expansions apply to the rest of the `LDn` family.
 </details>
 
 ### Logical
@@ -313,11 +339,114 @@ Opcode: 20 58 20 6e
 
 ### Misc. movement
 
-### Store
+<details>
+<summary> <code>INSvi32gpr</code>, <code>INSvi32lane</code> </summary>
 
-<!-- - `LD` for single and multiple structures
-- `LDR.ui`, `LDR.roX`, `LDP.i`, `LDUR.i`
-- elementwise `ADD`, `SUB`, `MUL`, `AND`, `EOR`, `NOT`, `ORR`, `ORN`
-- `INSvi32gpr`, `INSvi32lane`
-- some vector `MOVI` variants
-- `EXTv16i8`, `EXTv8i8` -->
+The implementation uses bitmasks and bit shifts to insert the vector elements, but could equivalently use extract and concat.
+Please advise if this is preferred.
+
+```
+Instruction: ins v0.s[1], v1.s[1]
+Opcode: 20 24 0c 6e
+{
+  #1 := 63:32[V1]
+  #5 := V0 & 0xFFFFFFFFFFFFFFFF00000000FFFFFFFF
+  #6 := #5 | 0xFFFFFFFF00000000 & pad:128[#1] << 0x20
+  V0 := #6
+}
+```
+```
+Instruction: ins v0.s[1], w1
+Opcode: 20 1c 0c 4e
+{
+  #3 := V0 & 0xFFFFFFFFFFFFFFFF00000000FFFFFFFF
+  #4 := #3 | 0xFFFFFFFF00000000 & pad:128[31:0[R1]] << 0x20
+  V0 := #4
+}
+```
+</details>
+
+<details>
+<summary> <code>MOVIv*i*</code>, <code>MOVIv*b_ns</code> </summary>
+
+```
+Instruction: movi v0.4h, 0xAB
+Opcode: 60 85 05 0f
+{
+  V0 := 0xAB00AB00AB00AB
+}
+```
+</details>
+
+<details>
+<summary> <code>EXTv*i*</code> </summary>
+
+This is implemented literally as described in the ISA with extract after concat.
+```
+Instruction: ext v0.16b, v1.16b, v2.16b, 3
+Opcode: 20 18 02 6e
+{
+  V0 := 151:24[V2.V1]
+}
+```
+</details>
+
+### Store
+Most of these have nearly identical implementations to the non-SIMD `STP` variants.
+
+<details>
+<summary> <code>STR.ro*</code>, <code>STR.pre</code>, <code>STR.post</code>, <code>STR.ui</code> </summary>
+
+For `STR.ro*`:
+```
+Instruction: str q0, [x1, x2]
+Opcode: 20 68 a2 3c
+{
+  mem := mem with [R1 + R2, el]:u128 <- V0
+}
+```
+For `STR.post` (`pre` is similar):
+```
+Instruction: str q0, [x1], 123
+Opcode: 20 b4 87 3c
+{
+  mem := mem with [R1, el]:u128 <- V0
+  R1 := R1 + 0x7B
+}
+```
+For `STR.ui`:
+```
+Instruction: str q0, [x1, 0xAB]
+Opcode: 20 b0 8a 3c
+{
+  mem := mem with [R1 + 0xAB, el]:u128 <- V0
+}
+```
+</details>
+
+<details>
+<summary> <code>STP.pre</code>, <code>STP.post</code>, <code>STP.i</code> </summary>
+
+```
+Instruction: stp q0, q1, [x2], #16
+Opcode: 40 84 80 ac
+{
+  #3 := R2
+  mem := mem with [#3, el]:u128 <- V0
+  mem := mem with [#3 + 0x10, el]:u128 <- V1
+  R2 := #3 + 0x10
+}
+```
+</details>
+
+<details>
+<summary> <code>STUR.i</code> </summary>
+
+```
+Instruction: stur q0, [x1, 0xAB]
+Opcode: 20 b0 8a 3c
+{
+  mem := mem with [R1 + 0xAB, el]:u128 <- V0
+}
+```
+</details>
