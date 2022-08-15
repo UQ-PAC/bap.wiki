@@ -1,3 +1,132 @@
+### For `libc-2.31.so`
+
+#### Memory Accesses
+
+| Instruction      | Status     | Comments |
+| ---------------- | :--------: | -------- |
+|   LDRSBWpre      |            |          |
+|   LDRSBWroX      |            |          |
+|   LDRSHWroX      |            |          |
+|   LDRSBXui       |            |          |
+|   LDPSWi         |            |          |
+|   LDRSHXui       |            |          |
+|   LDRSHWui       |            |          |
+|   LDRSBWui       |            |          |
+|   LDRSBWroW      |            |          |
+|   MOVID          |            |          |
+|   SWPLW          |            |          |
+|   SWPAX          |            |          |
+|   SWPAW          |            |          |
+|   STRHHpost      |            |          |
+
+#### Atomics
+
+| Instruction      | Status     | Comments |
+| ---------------- | :--------: | -------- |
+|   STXRW          |            |          | 
+|   STLXRW         |            |          | 
+|   STLXRX         |            |          | 
+|   STLRW          |            |          | 
+|   STXRX          |            |          | 
+|   LDXRW          |            |          | 
+|   LDXRX          |            |          | 
+|   LDAXRX         |            |          | 
+|   LDAXRW         |            |          | 
+|   LDADDX         |            |          | 
+|   LDADDLX        |            |          | 
+|   LDADDAX        |            |          | 
+|   LDADDAW        |            |          | 
+|   LDARW          |            |          | 
+|   LDARX          |            |          | 
+
+#### SIMD
+
+| Instruction      | Status     | Comments |
+| ---------------- | :--------: | -------- |
+|  DUPv4i32gpr     |            |          |
+|  DUPv16i8gpr     |            |          |
+|  UMOVvi8         |            |          |
+|  MOVIv2d_ns      |            |          |
+|  CNTv8i8         |            |          |
+|  ADDVv8i8v       |            |          |
+|  MVNIv2s_msl     |            |          |
+|  INSvi64gpr      |            |          |
+|  BITv8i8         |            |          |
+|  BSLv8i8         |            |          |
+|  ADDPv2i64       |            |          |
+|  UMINVv16i8v     |            |          |
+|  MVNIv2i32       |            |          |
+|  CMEQv16i8rz     |            |          |
+|  CMEQv16i8       |            |          |
+|  ADDPv16i8       |            |          |
+|  UMOVvi64        |            |          |
+
+#### Arith
+
+| Instruction      | Status     | Comments |
+| ---------------- | :--------: | -------- |
+|  SUBSWrx         |            |          | 
+|  CLZWr           |            |          | 
+|  SBCWr           |            |          | 
+|  ADCXr           |            |          | 
+|  SMULHrr         |            |          | 
+|  SBCXr           |            |          | 
+|  CLZXr           |            |          |
+
+#### Special 
+
+| Instruction      | Status     | Comments |
+| ---------------- | :--------: | -------- |
+|  MSR             |            |          |
+|  SYSxt           |            |          |
+|  XPACLRI         |            |          |
+|  PRFMui          |            |          |
+|  SVC             |            |          |
+|  MRS             |            |          |
+
+#### Floating Point
+
+| Instruction      | Status     | Comments |
+| ---------------- | :--------: | -------- |
+|    FCVTZSSWSri   |            |          |
+|    FCVTDSr       |            |          |
+|    UCVTFUXSri    |            |          |
+|    SCVTFUWSri    |            |          |
+|    SCVTFUWDri    |            |          |
+|    FSUBSrr       |            |          |
+|    FSUBDrr       |            |          |
+|    FNEGSr        |            |          |
+|    FMOVDXHighr   |            |          |
+|    FCMPSrr       |            |          |
+|    FCMPSri       |            |          |
+|    FCCMPDrr      |            |          |
+|    FABSSr        |            |          |
+|    FMOVSr        |            |          |
+|    FDIVSrr       |            |          |
+|    FDIVDrr       |            |          |
+|    FCMPEDri      |            |          |
+|    FCMPDri       |            |          |
+|    FMOVSi        |            |          |
+|    FADDDrr       |            |          |
+|    FNEGDr        |            |          |
+|    FADDSrr       |            |          |
+|    FMOVDi        |            |          |
+|    FCMPEDrr      |            |          |
+|    FABSDr        |            |          |
+|    FMOVSWr       |            |          |
+|    FMOVDr        |            |          |
+|    FCMPDrr       |            |          |
+|    FCSELSrrr     |            |          |
+|    FMULSrr       |            |          |
+|    FCSELDrrr     |            |          |
+|    FMULDrr       |            |          |
+|    FMOVDXr       |            |          |
+|    FMOVXDHighr   |            |          |
+|    FMOVWSr       |            |          |
+|    FMOVXDr       |            |          |
+
+
+
 ### For `cntlnm`
 
 [@DukMastaaa](https://github.com/dukmastaaa)
