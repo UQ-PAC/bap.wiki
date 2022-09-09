@@ -63,15 +63,16 @@
 
 #### Arith
 
+[@andrewj-brown](https://github.com/andrewj-brown)
 | Instruction      | Status     | Comments |
 | ---------------- | :--------: | -------- |
-|  SUBSWrx         |            |          | 
-|  CLZWr           |            |          | 
-|  SBCWr           |            |          | 
-|  ADCXr           |            |          | 
+|  SUBSWrx         | ✔️ |          | 
+|  CLZWr           | ✔️ |          | 
+|  SBCWr           | ✔️ |          | 
+|  ADCXr           | ✔️ |          | 
 |  SMULHrr         |            |          | 
-|  SBCXr           |            |          | 
-|  CLZXr           |            |          |
+|  SBCXr           | ✔️ |          | 
+|  CLZXr           | ✔️ |          |
 
 #### Special 
 
